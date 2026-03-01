@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verify Email</title>
+</head>
+<body>
+    <h2>Email Verification</h2>
+    <p>Enter the 4-digit code sent to <%= email %></p>
+
+    <form action="/verify-otp" method="POST">
+        <input type="hidden" name="email" value="<%= email %>">
+        <input type="text" name="otp" placeholder="Enter OTP" required>
+        <input type="submit" value="Verify">
+    </form>
+</body>
+</html>

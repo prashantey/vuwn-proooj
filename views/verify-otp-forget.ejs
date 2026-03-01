@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Verify OTP</title>
+</head>
+<body>
+    <div class="forget-container">
+        <h2>Enter OTP sent to <%= email %></h2>
+        <form action="/forget/verify-otp" method="POST">
+            <input type="hidden" name="email" value="<%= email %>">
+            <input type="number" name="otp" placeholder="Enter OTP" required>
+            <input type="submit" value="Verify OTP">
+        </form>
+    </div>
+</body>
+</html>
